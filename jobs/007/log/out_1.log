@@ -1,0 +1,461 @@
+Executing Job 3408828 on cpunode25.dyn.scc.plus.ac.at
+Running on: cpunode25.dyn.scc.plus.ac.at
+Running on CPUs: [53, 54, 117, 118]
+Now running cluster_jobs.ak_preproc_sens_yu.PreprocSensPipe
+Parameters: []
+Keyword Parameters: {'subject_id': '20050629hibe_krbe29', 'feature': 'envelope', 'epoch_len_s': 5.0}
+Job ID: 3408828, Task ID: 1
+Starting Job at 2026-11-27 09:38:36.622286
+##########
+START 20050629hibe_krbe29
+Output path: /mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/eog_meg_sens_epoch/20050629hibe_krbe29/20050629hibe_krbe29__feature_envelope__epoch_len_s_5.0.dat
+20050629hibe_krbe29 [PosixPath('/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition1_bodyscan_strgfix.fif'), PosixPath('/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition2_safeplace_strgfix.fif'), PosixPath('/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition3_podcast_strgfix.fif')]
+=== 20050629hibe_krbe29 condition 1_bodyscan ===
+Opening raw data file /mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition1_bodyscan_strgfix.fif...
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:130: RuntimeWarning: This filename (/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition1_bodyscan_strgfix.fif) does not conform to MNE naming conventions. All raw files should end with raw.fif, raw_sss.fif, raw_tsss.fif, _meg.fif, _eeg.fif, _ieeg.fif, raw.fif.gz, raw_sss.fif.gz, raw_tsss.fif.gz, _meg.fif.gz, _eeg.fif.gz or _ieeg.fif.gz
+  raw = mne.io.read_raw_fif(cur_path, preload=False)
+    Read a total of 13 projection items:
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+    Range : 14000 ... 982999 =     14.000 ...   982.999 secs
+Ready.
+Reading 0 ... 968999  =      0.000 ...   968.999 secs...
+Embedding : jquery-3.6.0.min.js
+Embedding : bootstrap.bundle.min.js
+Embedding : bootstrap.min.css
+Embedding : bootstrap-table/bootstrap-table.min.js
+Embedding : bootstrap-table/bootstrap-table.min.css
+Embedding : bootstrap-table/bootstrap-table-copy-rows.min.js
+Embedding : bootstrap-table/bootstrap-table-export.min.js
+Embedding : bootstrap-table/tableExport.min.js
+Embedding : bootstrap-icons/bootstrap-icons.mne.min.css
+Embedding : highlightjs/highlight.min.js
+Embedding : highlightjs/atom-one-dark-reasonable.min.css
+Effective window size : 2.048 (s)
+Plotting power spectral density (dB=True).
+Need more than one channel to make topography for mag. Disabling interactivity.
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 0.1 - 40 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 0.10
+- Lower transition bandwidth: 0.10 Hz (-6 dB cutoff frequency: 0.05 Hz)
+- Upper passband edge: 40.00 Hz
+- Upper transition bandwidth: 10.00 Hz (-6 dB cutoff frequency: 45.00 Hz)
+- Filter length: 33001 samples (33.001 s)
+
+Effective window size : 2.048 (s)
+Plotting power spectral density (dB=True).
+Need more than one channel to make topography for mag. Disabling interactivity.
+Starting EOGCleaner
+Filtering a subset of channels. The highpass and lowpass values in the measurement info will not be updated.
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 0.1 - 40 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 0.10
+- Lower transition bandwidth: 0.10 Hz (-6 dB cutoff frequency: 0.05 Hz)
+- Upper passband edge: 40.00 Hz
+- Upper transition bandwidth: 10.00 Hz (-6 dB cutoff frequency: 45.00 Hz)
+- Filter length: 33001 samples (33.001 s)
+
+Finished EOGCleaner
+Finding events on: STI101
+12 events found on stim channel STI101
+Event IDs: [ 21  41 122 123 124 125 126 222 223 224 225 253]
+Finding events on: STI101
+12 events found on stim channel STI101
+Event IDs: [ 21  41 122 123 124 125 126 222 223 224 225 253]
+Effective window size : 20.480 (s)
+Plotting power spectral density (dB=True).
+Need more than one channel to make topography for mag. Disabling interactivity.
+Zero order coefficient: 0.0 
+First order coefficient: 0.9995012488768108
+Linear correlation computed as R=1.000 and p=0.00e+00
+Drift rate: 498.8 μs/s (total drift over 724.1 s recording: 361.2 ms)
+Resampling other
+Finding events on: AKALIGN0003
+Trigger channel AKALIGN0003 has a non-zero initial value of 21 (consider using initial_event=True to detect this event)
+Finding events on: AKALIGN0003
+Trigger channel AKALIGN0003 has a non-zero initial value of 21 (consider using initial_event=True to detect this event)
+Correcting annotations in other
+Cropping 0.050 s from the end of other
+Creating RawArray with float64 data, n_channels=1, n_times=72411
+    Range : 0 ... 72410 =      0.000 ...   724.100 secs
+Ready.
+Not setting metadata
+144 matching events found
+No baseline correction applied
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 14.10% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 0.95% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 2.12% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.65% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 10.30% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 4.42% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.03% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 23.92% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+Created an SSP operator (subspace dimension = 1)
+13 projection items activated
+Using data from preloaded Raw for 144 events and 500 original time points ...
+0 bad epochs dropped
+Adding metadata with 17 columns
+Adding metadata with 17 columns
+144 matching events found
+No baseline correction applied
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 14.10% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 0.95% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 2.12% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.65% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 10.30% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 4.42% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.03% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 23.92% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+Created an SSP operator (subspace dimension = 1)
+    Using multitaper spectrum estimation with 7 DPSS windows
+Plotting power spectral density (dB=True).
+Averaging across epochs before plotting...
+Need more than one channel to make topography for mag. Disabling interactivity.
+=== 20050629hibe_krbe29 condition 2_safeplace ===
+Opening raw data file /mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition2_safeplace_strgfix.fif...
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:130: RuntimeWarning: This filename (/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition2_safeplace_strgfix.fif) does not conform to MNE naming conventions. All raw files should end with raw.fif, raw_sss.fif, raw_tsss.fif, _meg.fif, _eeg.fif, _ieeg.fif, raw.fif.gz, raw_sss.fif.gz, raw_tsss.fif.gz, _meg.fif.gz, _eeg.fif.gz or _ieeg.fif.gz
+  raw = mne.io.read_raw_fif(cur_path, preload=False)
+    Read a total of 13 projection items:
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+    Range : 39000 ... 996999 =     39.000 ...   996.999 secs
+Ready.
+Reading 0 ... 957999  =      0.000 ...   957.999 secs...
+Embedding : jquery-3.6.0.min.js
+Embedding : bootstrap.bundle.min.js
+Embedding : bootstrap.min.css
+Embedding : bootstrap-table/bootstrap-table.min.js
+Embedding : bootstrap-table/bootstrap-table.min.css
+Embedding : bootstrap-table/bootstrap-table-copy-rows.min.js
+Embedding : bootstrap-table/bootstrap-table-export.min.js
+Embedding : bootstrap-table/tableExport.min.js
+Embedding : bootstrap-icons/bootstrap-icons.mne.min.css
+Embedding : highlightjs/highlight.min.js
+Embedding : highlightjs/atom-one-dark-reasonable.min.css
+Effective window size : 2.048 (s)
+Plotting power spectral density (dB=True).
+Need more than one channel to make topography for mag. Disabling interactivity.
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 0.1 - 40 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 0.10
+- Lower transition bandwidth: 0.10 Hz (-6 dB cutoff frequency: 0.05 Hz)
+- Upper passband edge: 40.00 Hz
+- Upper transition bandwidth: 10.00 Hz (-6 dB cutoff frequency: 45.00 Hz)
+- Filter length: 33001 samples (33.001 s)
+
+Effective window size : 2.048 (s)
+Plotting power spectral density (dB=True).
+Need more than one channel to make topography for mag. Disabling interactivity.
+Starting EOGCleaner
+Filtering a subset of channels. The highpass and lowpass values in the measurement info will not be updated.
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 0.1 - 40 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 0.10
+- Lower transition bandwidth: 0.10 Hz (-6 dB cutoff frequency: 0.05 Hz)
+- Upper passband edge: 40.00 Hz
+- Upper transition bandwidth: 10.00 Hz (-6 dB cutoff frequency: 45.00 Hz)
+- Filter length: 33001 samples (33.001 s)
+
+Finished EOGCleaner
+Finding events on: STI101
+14 events found on stim channel STI101
+Event IDs: [ 22  32  42 123 124 125 126 127 223 224 225 226 229 254]
+Finding events on: STI101
+14 events found on stim channel STI101
+Event IDs: [ 22  32  42 123 124 125 126 127 223 224 225 226 229 254]
+Effective window size : 20.480 (s)
+Plotting power spectral density (dB=True).
+Need more than one channel to make topography for mag. Disabling interactivity.
+Zero order coefficient: -5.684341886080802e-14 
+First order coefficient: 0.9995012488768107
+Linear correlation computed as R=1.000 and p=0.00e+00
+Drift rate: 498.8 μs/s (total drift over 646.1 s recording: 322.2 ms)
+Cropping 0.000 s from the start of other
+Resampling other
+Finding events on: AKALIGN0003
+Trigger channel AKALIGN0003 has a non-zero initial value of 22 (consider using initial_event=True to detect this event)
+Finding events on: AKALIGN0003
+Trigger channel AKALIGN0003 has a non-zero initial value of 22 (consider using initial_event=True to detect this event)
+Correcting annotations in other
+Cropping 0.050 s from the end of other
+Creating RawArray with float64 data, n_channels=1, n_times=64610
+    Range : 0 ... 64609 =      0.000 ...   646.090 secs
+Ready.
+Not setting metadata
+129 matching events found
+No baseline correction applied
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 14.10% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 0.95% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 2.12% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.65% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 10.30% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 4.42% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.03% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 23.92% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+Created an SSP operator (subspace dimension = 1)
+13 projection items activated
+Using data from preloaded Raw for 129 events and 500 original time points ...
+0 bad epochs dropped
+Adding metadata with 17 columns
+Adding metadata with 17 columns
+129 matching events found
+No baseline correction applied
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 14.10% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 0.95% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 2.12% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.65% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 10.30% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 4.42% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.03% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 23.92% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+Created an SSP operator (subspace dimension = 1)
+    Using multitaper spectrum estimation with 7 DPSS windows
+Plotting power spectral density (dB=True).
+Averaging across epochs before plotting...
+Need more than one channel to make topography for mag. Disabling interactivity.
+=== 20050629hibe_krbe29 condition 3_podcast ===
+Opening raw data file /mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition3_podcast_strgfix.fif...
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:130: RuntimeWarning: This filename (/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition3_podcast_strgfix.fif) does not conform to MNE naming conventions. All raw files should end with raw.fif, raw_sss.fif, raw_tsss.fif, _meg.fif, _eeg.fif, _ieeg.fif, raw.fif.gz, raw_sss.fif.gz, raw_tsss.fif.gz, _meg.fif.gz, _eeg.fif.gz or _ieeg.fif.gz
+  raw = mne.io.read_raw_fif(cur_path, preload=False)
+    Read a total of 13 projection items:
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+    Range : 19000 ... 942999 =     19.000 ...   942.999 secs
+Ready.
+Reading 0 ... 923999  =      0.000 ...   923.999 secs...
+Embedding : jquery-3.6.0.min.js
+Embedding : bootstrap.bundle.min.js
+Embedding : bootstrap.min.css
+Embedding : bootstrap-table/bootstrap-table.min.js
+Embedding : bootstrap-table/bootstrap-table.min.css
+Embedding : bootstrap-table/bootstrap-table-copy-rows.min.js
+Embedding : bootstrap-table/bootstrap-table-export.min.js
+Embedding : bootstrap-table/tableExport.min.js
+Embedding : bootstrap-icons/bootstrap-icons.mne.min.css
+Embedding : highlightjs/highlight.min.js
+Embedding : highlightjs/atom-one-dark-reasonable.min.css
+Effective window size : 2.048 (s)
+Plotting power spectral density (dB=True).
+Need more than one channel to make topography for mag. Disabling interactivity.
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 0.1 - 40 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 0.10
+- Lower transition bandwidth: 0.10 Hz (-6 dB cutoff frequency: 0.05 Hz)
+- Upper passband edge: 40.00 Hz
+- Upper transition bandwidth: 10.00 Hz (-6 dB cutoff frequency: 45.00 Hz)
+- Filter length: 33001 samples (33.001 s)
+
+Effective window size : 2.048 (s)
+Plotting power spectral density (dB=True).
+Need more than one channel to make topography for mag. Disabling interactivity.
+Starting EOGCleaner
+Filtering a subset of channels. The highpass and lowpass values in the measurement info will not be updated.
+Filtering raw data in 1 contiguous segment
+Setting up band-pass filter from 0.1 - 40 Hz
+
+FIR filter parameters
+---------------------
+Designing a one-pass, zero-phase, non-causal bandpass filter:
+- Windowed time-domain design (firwin) method
+- Hamming window with 0.0194 passband ripple and 53 dB stopband attenuation
+- Lower passband edge: 0.10
+- Lower transition bandwidth: 0.10 Hz (-6 dB cutoff frequency: 0.05 Hz)
+- Upper passband edge: 40.00 Hz
+- Upper transition bandwidth: 10.00 Hz (-6 dB cutoff frequency: 45.00 Hz)
+- Filter length: 33001 samples (33.001 s)
+
+Finished EOGCleaner
+Finding events on: STI101
+14 events found on stim channel STI101
+Event IDs: [ 23  33  43 124 125 126 127 128 224 225 226 227 230 255]
+Finding events on: STI101
+14 events found on stim channel STI101
+Event IDs: [ 23  33  43 124 125 126 127 128 224 225 226 227 230 255]
+Effective window size : 20.480 (s)
+Plotting power spectral density (dB=True).
+Need more than one channel to make topography for mag. Disabling interactivity.
+Zero order coefficient: 0.0 
+First order coefficient: 0.9995012488768106
+Linear correlation computed as R=1.000 and p=0.00e+00
+Drift rate: 498.8 μs/s (total drift over 579.4 s recording: 289.0 ms)
+Resampling other
+Finding events on: AKALIGN0003
+Trigger channel AKALIGN0003 has a non-zero initial value of 23 (consider using initial_event=True to detect this event)
+Finding events on: AKALIGN0003
+Trigger channel AKALIGN0003 has a non-zero initial value of 23 (consider using initial_event=True to detect this event)
+Correcting annotations in other
+Cropping 0.050 s from the end of other
+Creating RawArray with float64 data, n_channels=1, n_times=57939
+    Range : 0 ... 57938 =      0.000 ...   579.380 secs
+Ready.
+Not setting metadata
+115 matching events found
+No baseline correction applied
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 14.10% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 0.95% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 2.12% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.65% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 10.30% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 4.42% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.03% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:404: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 23.92% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  ep = mne.make_fixed_length_epochs(
+Created an SSP operator (subspace dimension = 1)
+13 projection items activated
+Using data from preloaded Raw for 115 events and 500 original time points ...
+0 bad epochs dropped
+Adding metadata with 17 columns
+Adding metadata with 17 columns
+115 matching events found
+No baseline correction applied
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 14.10% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 0.95% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 2.12% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.65% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 10.30% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 4.42% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.03% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/.pixi/envs/default/lib/python3.12/site-packages/almkanal/almkanal_steps/stimulus_utils.py:457: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 23.92% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  epochs_all = mne.concatenate_epochs(epochs_list, verbose=verbose)
+Created an SSP operator (subspace dimension = 1)
+    Using multitaper spectrum estimation with 7 DPSS windows
+Plotting power spectral density (dB=True).
+Averaging across epochs before plotting...
+Need more than one channel to make topography for mag. Disabling interactivity.
+Adding metadata with 17 columns
+388 matching events found
+No baseline correction applied
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:156: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 14.10% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  merged = mne.concatenate_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:156: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 0.95% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  merged = mne.concatenate_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:156: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 2.12% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  merged = mne.concatenate_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:156: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.65% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  merged = mne.concatenate_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:156: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 10.30% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  merged = mne.concatenate_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:156: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 4.42% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  merged = mne.concatenate_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:156: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 8.03% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  merged = mne.concatenate_epochs(
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:156: RuntimeWarning: Projection vector 'generated with autossp-1.0.1' has been reduced to 23.92% of its original magnitude by subselecting 1/102 of the original channels. If the ignored channels were bad during SSP computation, we recommend recomputing proj (via compute_proj_raw or related functions) with the bad channels properly marked, because computing SSP with bad channels present in the data but unmarked is dangerous (it can bias the PCA used by SSP). On the other hand, if you know that all channels were good during SSP computation, you can safely use info.normalize_proj() to suppress this warning during projection.
+  merged = mne.concatenate_epochs(
+Created an SSP operator (subspace dimension = 1)
+Saved Joblib file: /mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/eog_meg_sens_epoch/20050629hibe_krbe29/20050629hibe_krbe29__feature_envelope__epoch_len_s_5.0.dat
+##########
+Job stopped at 2026-11-27 09:39:08.286668
+Execution took 0:00:31.664382
+Your job used an average of 0.41 CPUs
+Your job asked for 9.31GB of RAM
+Your job used a maximum of 0.82GB of RAM
+You overestimated you memory usage by 1031.51%.

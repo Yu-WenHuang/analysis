@@ -1,0 +1,42 @@
+Executing Job 3404507 on cpunode04.dyn.scc.plus.ac.at
+Running on: cpunode04.dyn.scc.plus.ac.at
+Running on CPUs: [4, 5, 68, 69]
+Now running cluster_jobs.ak_preproc_sens_yu.PreprocSensPipe
+Parameters: []
+Keyword Parameters: {'subject_id': '20050629hibe_krbe29', 'feature': 'envelope', 'epoch_len_s': 5.0}
+Job ID: 3404507, Task ID: 1
+Starting Job at 2026-11-26 14:19:01.714582
+##########
+START 20050629hibe_krbe29
+Output path: /mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/eog_meg_sens_epoch/20050629hibe_krbe29/20050629hibe_krbe29__feature_envelope__epoch_len_s_5.0.dat
+20050629hibe_krbe29 [PosixPath('/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition1_bodyscan_strgfix.fif'), PosixPath('/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition2_safeplace_strgfix.fif'), PosixPath('/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition3_podcast_strgfix.fif')]
+=== 20050629hibe_krbe29 condition 1_bodyscan ===
+Opening raw data file /mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition1_bodyscan_strgfix.fif...
+/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py:130: RuntimeWarning: This filename (/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy/sinuhe/250108/20050629hibe_krbe29_condition1_bodyscan_strgfix.fif) does not conform to MNE naming conventions. All raw files should end with raw.fif, raw_sss.fif, raw_tsss.fif, _meg.fif, _eeg.fif, _ieeg.fif, raw.fif.gz, raw_sss.fif.gz, raw_tsss.fif.gz, _meg.fif.gz, _eeg.fif.gz or _ieeg.fif.gz
+  raw = mne.io.read_raw_fif(cur_path, preload=False)
+    Read a total of 13 projection items:
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+        generated with autossp-1.0.1 (1 x 306)  idle
+    Range : 14000 ... 982999 =     14.000 ...   982.999 secs
+Ready.
+Traceback (most recent call last):
+  File "/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/jobs/005/slurm/runner.py", line 69, in <module>
+    job_object.run_private()
+  File "/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/jobs/005/slurm/plus_slurm/job.py", line 55, in run_private
+    return self.run(*self.args, **self.kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/ceph/groups_ssd/SCCGroup/salzburg_brain_dynamics/yuwen/analysis/cluster_jobs/ak_preproc_sens_yu.py", line 143, in run
+    cur_raw.set_channel_types({
+    ^^^^^^^
+NameError: name 'cur_raw' is not defined. Did you mean: 'cur_path'?
