@@ -29,6 +29,18 @@ from EOG.eog_utils import (
     DEFAULT_FLAT_THRESHOLD_V,
     DEFAULT_MAX_BAD_FRACTION,
 )
+#define conditions
+import re
+
+CONDITIONS = ('bodyscan', 'safeplace', 'podcast')
+COND_RE = re.compile(
+    r'^(?P<subj>.+?)(?:_condition\d)?_(?P<cond>' + '|'.join(CONDITIONS) + r')(?:_strgfix)?\.fif$'
+)
+
+
+def parse_name(path):
+    m = COND_RE.match(path.name)
+    return (m['subj'], m['cond']) if m else None
 
 # Map audio onset triggers to stimulus files.
 TRIGGERS = {
@@ -36,6 +48,19 @@ TRIGGERS = {
     22: "safeplace.wav",
     23: "podcast.wav",
 }
+#存檔檔名設定
+import sys
+
+class Tee:
+    def __init__(self, *streams):
+        self.streams = streams
+    def write(self, s):
+        for st in self.streams:
+            st.write(s)
+            st.flush()
+    def flush(self):
+        for st in self.streams:
+            st.flush()
 
 #%%
 class PreprocSensPipe(Job):
@@ -59,29 +84,36 @@ class PreprocSensPipe(Job):
         check_and_correct_eog_channel_assignment: bool = DEFAULT_CHECK_CHANNEL_ASSIGNMENT,
         flat_threshold_v: float = DEFAULT_FLAT_THRESHOLD_V,
         max_bad_fraction: float = DEFAULT_MAX_BAD_FRACTION,
-    ) -> None:
-        
+        ) -> None:
+
+        # ---- log 同時寫進受試者資料夾 ----
+        out_dir = Path(self.full_output_path).parent
+        out_dir.mkdir(parents=True, exist_ok=True)
+        log_file = open(out_dir / f'{subject_id}_preproc.log', 'w')
+        sys.stdout = Tee(sys.__stdout__, log_file)
+        sys.stderr = Tee(sys.__stderr__, log_file)
+
         print("START", subject_id, flush=True)
         print("Output path:", self.full_output_path, flush=True)
-        
+
+        # ---- 路徑 ----
         base_path = Path(
             '/mnt/ceph/groups_hdd/SCCGroup/salzburg_brain_dynamics/staff/yuwen/sd_therapy'
         )
-
         data_path = base_path / 'sinuhe'
         audio_path = base_path / 'audio_data'
-        
-        path_list = natsorted(
-            data_path.glob(f"*/{subject_id}_condition[1-3]_*_strgfix.fif")
-        )
+
+        # ---- 找這位受試者的檔案 ----
+        path_list = []
+        for p in natsorted(data_path.glob('*/*.fif')):
+            parsed = parse_name(p)
+            if parsed and parsed[0] == subject_id:
+                path_list.append((p, parsed[1]))
 
         print(subject_id, path_list, flush=True)
-
         if not path_list:
             raise ValueError(f"No MEG blocks found for {subject_id}.")
-        
-        # 21/41 = Bodyscan, 22/42 = Safe Place, 23/43 = Podcast. The end codes
-        # mark the transition to questions.
+
         def make_spans(raw):
             return StimulusSpanSpec.from_events(
                 raw,
@@ -120,22 +152,25 @@ class PreprocSensPipe(Job):
                     ),
                 ],
             )
+
         epochs_by_cond = {}
         reports_by_cond = {}
 
-        for cur_path in path_list:
-            cond = cur_path.name.split('_condition')[1].split('_strgfix')[0]  # 例如 '1_bodyscan'
+        for cur_path, cond in path_list:
             print(f"=== {subject_id} condition {cond} ===", flush=True)
 
+            if cond in epochs_by_cond:
+                raise ValueError(f"Duplicate condition {cond} for {subject_id}")
+
             raw = mne.io.read_raw_fif(cur_path, preload=False)
-            
+
             for old, new, channel_type in [
                 ("BIO001", "EOG001", "eog"),
                 ("BIO002", "EOG002", "eog"),
                 ("BIO003", "ECG003", "ecg"),
             ]:
                 if old in raw.ch_names:
-                    raw.set_channel_types({old: ch_type})
+                    raw.set_channel_types({old: channel_type})
                     raw.rename_channels({old: new})
 
             raw.set_channel_types({"EOG001": "eog", "EOG002": "eog"})
@@ -144,27 +179,29 @@ class PreprocSensPipe(Job):
             raw.pick([c for c in keep if c in raw.ch_names])
             raw.load_data()
 
-            epochs, report = build_ak().run(raw)   # 每個 block 用全新的 AlmKanal
+            epochs, report = build_ak().run(raw)
             epochs_by_cond[cond] = epochs
             reports_by_cond[cond] = report
-
             del raw
 
-        # 合併（只有在 epochs 是 mne.Epochs 時才可行）
+        # ---- 合併(固定順序)----
+        order = ['bodyscan', 'safeplace', 'podcast']
         merged = None
         try:
             merged = mne.concatenate_epochs(
-                list(epochs_by_cond.values()), on_mismatch='ignore'
+                [epochs_by_cond[c] for c in order if c in epochs_by_cond],
+                on_mismatch='ignore',
             )
         except Exception as e:
             print(f"Could not concatenate epochs ({e}); saving per-condition only.", flush=True)
 
         epo_data = {
-            'epochs': merged,                 # 合併後（失敗則為 None）
+            'epochs': merged,
             'epochs_by_condition': epochs_by_cond,
         }
         joblib.dump(epo_data, self.full_output_path)
-        print(f"Saved Joblib file: {self.full_output_path}", flush=True)        
+        print(f"Saved Joblib file: {self.full_output_path}", flush=True)
+        print(f"Finished EOG preprocessing for {subject_id}", flush=True)
         
 
         
